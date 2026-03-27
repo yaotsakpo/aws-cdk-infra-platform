@@ -1,0 +1,15 @@
+{
+  "env_name": "dev",
+  "vpc_cidr": "10.0.0.0/16",
+  "max_azs": 2,
+  "ecs_cpu": 256,
+  "ecs_memory": 512,
+  "ecs_desired_count": 1,
+  "ecs_min_capacity": 1,
+  "ecs_max_capacity": 4,
+  "lambda_memory": 128,
+  "lambda_timeout": 30,
+  "s3_lifecycle_days": 90,
+  "alarm_error_threshold": 10,
+  "alarm_eval_periods": 3
+}

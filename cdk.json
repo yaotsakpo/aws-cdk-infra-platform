@@ -1,0 +1,12 @@
+{
+  "app": "python3 cdk/app.py",
+  "context": {
+    "env": "dev",
+    "project_name": "infra-platform",
+    "tags": {
+      "Project": "infra-platform",
+      "ManagedBy": "CDK",
+      "Team": "platform-engineering"
+    }
+  }
+}

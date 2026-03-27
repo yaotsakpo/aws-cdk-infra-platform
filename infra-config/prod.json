@@ -1,0 +1,15 @@
+{
+  "env_name": "prod",
+  "vpc_cidr": "10.1.0.0/16",
+  "max_azs": 3,
+  "ecs_cpu": 512,
+  "ecs_memory": 1024,
+  "ecs_desired_count": 2,
+  "ecs_min_capacity": 2,
+  "ecs_max_capacity": 10,
+  "lambda_memory": 256,
+  "lambda_timeout": 60,
+  "s3_lifecycle_days": 365,
+  "alarm_error_threshold": 5,
+  "alarm_eval_periods": 2
+}
